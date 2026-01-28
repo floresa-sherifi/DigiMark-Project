@@ -1,0 +1,1234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+body {
+    background-color: #f7f9fc;
+    color: darkblue;
+    font-weight: 300;
+    line-height: 1.5;
+    font-size: 16px
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;/*ne mes  horizontalisht */
+}
+
+.top-bar {
+    background-color: #050548;
+    color: white;
+    font-size: 0.9rem;
+    padding: 7px 0;
+}
+
+.top-bar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;/*i vendos vertiklisht */
+    flex-wrap: wrap;
+}
+
+.contact-info span .social-media span {
+    margin-right: 25px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.social-media a {
+    margin: 5px;
+    color: white;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-media a:hover {
+    color: #61a0ff;
+}
+
+.divider {
+    margin: 0 10px;
+    opacity: 0.6;
+}
+
+/*pjesa navbarit*/
+.header {
+    background: darkblue;
+    box-shadow: 0 2px 4px rgba(11 23 71/10%);
+
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #ffffff;
+    cursor: poineter;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-weight: 500;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #61a0ff;
+}
+
+.nav-links li.has-dropdown > a::after{
+    content:" ▼ ";
+    font-size: 12px;
+    margin-left: 4px;
+    opacity: 0.7;
+}
+
+.btn {
+    padding: 10px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    border: none;
+}
+
+.btn {
+    background-color: darkblue;
+    color: white;
+}
+
+.btn:hover {
+    background-color: #4856a0
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #0b1747;
+    border: 2px solid #0b1747;
+}
+
+.btn-secondary:hover {
+    background-color: #0b1747;
+    color: white;
+}
+
+.btn-outline {
+    background: none;
+    border: 2px solid #0b1747;
+    color: #0b1747;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-outline:hover {
+    background-color: #0b1747;
+    color: white;
+}
+
+
+/*pjesa e heroit*/
+.hero {
+    width: 100%;
+    height: 90vh;
+    background: url(images/bg1.jpg) center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8%;
+    gap: 60px;
+    color: white;
+    position: relative
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 139, 0.69);
+    z-index: 0;
+}
+
+.hero > * {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    flex: 1.2;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero-content .hero-description {
+    font-size: 17px;
+    max-width: 450px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.hero-content .subtitle {
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    opacity: 0.8;
+}
+
+.btn {
+    background: white;
+    color: #00337a;
+    padding: 13px 28px;
+    font-size: 16px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 450px;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid rgba(255, 255, 255, 0.2);
+}
+
+/*pjesa rreth nesh */
+.about {
+    padding: 90px 0;
+    background: white;
+}
+
+.about-flex {
+    display: flex;
+    gap: 4rem;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.about-img img {
+    width: 450px;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 50% 65%;
+    border: 6px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-text h1 {
+    font-size: 25px;
+    color: darkblue;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-text h2 {
+    font-size: 50px;
+    color: black;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.btn-secondary {
+    padding: 12px 36px;
+    margin: 35px;
+    background-color: #0b1747;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #4856a0;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.about-text p {
+    font-size: 20px;
+
+}
+
+.fun-facts {
+    background-color: #050548;
+    color: #e8ebf9;
+    padding: 50px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Kontejneri i brendshëm me flex për rreshtim horizontal */
+.fun-facts-wrapper {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Pjesa e majtë */
+.left-side {
+    flex: 0 0 35%;
+    /* marr 35% të gjerësisë */
+    text-align: left;
+}
+
+.subtitle {
+    color: #2c7be5;
+    /* blu e ndezur */
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.titlee {
+    font-size: 48px;
+    font-weight: 900;
+    margin: 0;
+}
+
+/* Pjesa e djathtë me fakte */
+.right-side {
+    flex: 0 0 60%;
+    /* merr 60% të gjerësisë */
+    display: flex;
+    justify-content: flex-end;
+    gap: 60px;
+}
+
+/* Cilësimet për çdo fakt */
+.fact {
+    text-align: center;
+    color: #e8ebf9;
+    min-width: 100px;
+}
+
+/* Ikonat */
+.icon {
+    color: #2c7be5;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Numrat */
+.fact h3 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1;
+}
+
+/* Përshkrimet */
+.fact p {
+    font-size: 14px;
+    margin-top: 6px;
+    color: #a5b0cf;
+}
+
+/* Responsive vogël për të vendosur në kolonë nëse duam */
+@media (max-width: 768px) {
+    .fun-facts-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .right-side {
+        justify-content: flex-start;
+        gap: 30px;
+        margin-top: 25px;
+        flex-wrap: wrap;
+    }
+}
+
+
+/*pjesa e sherbimeve */
+.services {
+    padding: 60px 0;
+    background: white;
+    text-align: center;
+}
+
+.services h1 {
+    font-size: 32px;
+    color: #0b2345;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 0 20px;
+
+}
+
+.card {
+    width: 100%;
+    height: 240px;
+    perspective: 1000px;
+}
+
+.card .inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: tranform .7s;
+    transform-style: preserve-3d;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.front .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.front img {
+    width: 60px;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+.front h2 {
+    font-size: 18px;
+    color: #0b2345;
+    margin: 5px
+}
+
+/* pse ne */
+.pse-ne {
+    padding: 90px 0;
+    background: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.containeer {
+    width: 80%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+
+}
+
+.left {
+    flex: 1;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.left h1 {
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.desc {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 40px;
+    width: 85%;
+}
+
+.progress-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.circle {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: conic-gradient(#003baf 80%, #d9e1f2 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #003baf;
+    position: relative;
+}
+
+.circle::before {
+    content: "";
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    background: white;
+    border-radius: 50%;
+}
+
+.circle span {
+    position: relative;
+    z-index: 2;
+}
+
+.right {
+    flex: 1;
+    position: relative;
+}
+
+.img-shape {
+    width: 420px;
+    height: 500px;
+    background: #ffffff;
+    border-radius: 50% 60% 45% 55% / 55% 45% 60% 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5)
+}
+
+.img-shape img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+
+}
+
+/*puna jon */
+:root {
+    --accent: #0b57d0;
+    --muted: #6b6f76;
+    --dash: #cfd7e6;
+    --circle-size: 52px;
+}
+
+/* Seksioni */
+.work-process {
+    text-align: center;
+    background-color: #f7f9fc;
+    padding: 80px 0;
+    max-width: 1050px;
+    margin: auto;
+}
+
+/* Teksti sipër */
+.eyebrow {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.work-process h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 55px;
+}
+
+/* Steps container */
+.steps {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+}
+
+/* Secili hap */
+.step {
+    width: 25%;
+    position: relative;
+}
+
+/* Vijat – të shkurtra, në mes të rrethave */
+.line {
+    position: absolute;
+    top: 26px;
+    left: -60px;
+    /* distanca perfekte si në foto */
+    width: 120px;
+    height: 2px;
+    background: repeating-linear-gradient(to right,
+            var(--dash),
+            var(--dash) 10px,
+            transparent 10px,
+            transparent 20px);
+}
+
+/* Rrethi me numër */
+.circlee {
+    width: var(--circle-size);
+    height: var(--circle-size);
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    background: white;
+    color: var(--accent);
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+}
+
+/* Rrethi 1 i mbushur */
+.circlee.active {
+    background: var(--accent);
+    color: white;
+    background-color: var(--accent);
+}
+
+/* Titulli dhe përshkrimi */
+.title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.title h3 {
+    font-size: 20px;
+}
+
+.descc {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+/* pjesa e ekipit */
+:root {
+    --bg: #f6f7fb;
+    --card-bg: #fff;
+    --accent: #1556d6;
+    --muted: #7b8599;
+    --max-width: 1200px;
+    --container-pad: 40px;
+}
+
+.wrap {
+    max-width: var(--max-width);
+    margin: 40px auto;
+    padding: var(--container-pad);
+}
+
+.team-section {
+    display: flex;
+    gap: 48px;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+/* Left column */
+.left {
+    flex: 1 1 48%;
+    min-width: 260px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 3rem;
+    line-height: 1.02;
+    margin: 0 0 18px 0;
+    letter-spacing: -0.02em;
+}
+
+p.lead {
+    color: var(--muted);
+    margin: 0 0 22px 0;
+    max-width: 52ch;
+}
+
+.benefits {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.benefit {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    color: #212834;
+}
+
+.check {
+    min-width: 28px;
+    min-height: 28px;
+    border-radius: 50%;
+    background: #e8f0ff;
+    color: var(--accent);
+    display: inline-grid;
+    place-items: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-top: 2px;
+}
+
+.cta {
+    margin-top: 24px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 28px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 6px 18px rgba(21, 86, 214, 0.16);
+    transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(21, 86, 214, 0.18);
+}
+
+/* Right column - team grid */
+.right {
+    flex: 0 0 46%;
+    min-width: 280px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px 28px;
+    align-items: center;
+    justify-items: center;
+}
+
+.member {
+    width: 160px;
+    text-align: center;
+}
+
+.avatar {
+    width: 170x;
+    height: 170px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: block;
+    margin: 0 auto 12px auto;
+    border: 6px solid rgba(81, 92, 110, 0.06);
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.02), rgba(255, 255, 255, 0.02));
+    box-shadow: 0 6px 18px rgba(15, 20, 30, 0.04);
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.name {
+    font-weight: 600;
+    font-size: 0.98rem;
+    margin-bottom: 4px;
+}
+
+.role {
+    font-size: 0.86rem;
+    color: var(--muted);
+}
+
+/* Larger single column on narrow screens */
+@media (max-width:900px) {
+    .team-section {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    h1 {
+        font-size: 2.3rem;
+    }
+
+    .right {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+    }
+
+    .member {
+        width: 120px;
+    }
+
+    .avatar {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media (max-width:560px) {
+    .right {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-section {
+        padding-bottom: 20px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+}
+
+/* small footer hint */
+.hint {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+
+/*pjesa e cmimit(pricing)  */
+.pricing-section {
+    text-align: center;
+    padding: 80px 0;
+    background: white;
+    font-family: "Inter", sans-serif;
+}
+
+.pricing-header h4 {
+    color: #5573ff;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.pricing-header h1 {
+    font-size: 2.4rem;
+    max-width: 650px;
+    margin: 0 auto 50px auto;
+    font-weight: 700;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.pricing-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+}
+
+.featured {
+    background: #ffffff;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.10);
+    border: 2px solid #e7edff;
+}
+
+.pricing-card h3 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 2.4rem;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.price span {
+    font-size: 1rem;
+    color: #7c879a;
+}
+
+.pricing-card p {
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+.btn-outline,
+.btn-filled {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-outline {
+    border: 2px solid #5573ff;
+    color: #5573ff;
+    background: #ffffff;
+}
+
+.btn-outline:hover {
+    background: #5573ff;
+    color: white;
+}
+
+.btn-filled {
+    background: #5573ff;
+    color: white;
+    border: none;
+}
+
+.btn-filled:hover {
+    background: #3b5afc;
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.features li {
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+/* FAQ*/
+.faq-section {
+    background: white;
+    padding: 90px 0;
+    font-family: "Inter", sans-serif;
+}
+
+.faq-container {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    padding: 0 30px;
+}
+
+/* Left Side */
+.eyebrow {
+    font-size: 0.9rem;
+    color: #5c6ef8;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.titulli {
+    font-size: 2.6rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #0d1b2a;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #606f86;
+    max-width: 380px;
+    margin-bottom: 30px;
+}
+
+.faq-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #3b60ff;
+    color: #fff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.faq-btn:hover {
+    background: #244aff;
+}
+
+/* Right Side - FAQ Accordion */
+.faq-right .faq-item {
+    background: white;
+    border-radius: 10px;
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    border: 1px solid #e6e9f0;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.faq-item:hover {
+    border-color: #9bb4ff;
+}
+
+.faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #0d1b2a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 0;
+}
+
+.faq-question .icon {
+    font-size: 1.1rem;
+    color: #244aff;
+    font-weight: 700;
+    margin-left: 10px;
+    transition: 0.3 ease;
+}
+
+.faq-answer {
+    margin-top: 10px;
+    color: #556274;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    display: none;
+}
+
+/* Open State */
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+.faq-item.open .icon {
+    color: #244aff;
+}
+
+/* Plus Icon */
+.icon {
+    font-size: 1.5rem;
+    font-weight: 300;
+    transition: 0.2s;
+    color: #3b60ff;
+}
+
+
+
+/* ------------------ NEWSLETTER ------------------ */
+
+.newsletter {
+    text-align: center;
+    padding: 80px 20px;
+    background: #050548;
+    color: white;
+}
+
+.newsletter .small-title {
+    color: #4c9fff;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.newsletter h1 {
+    font-size: 38px;
+    margin-bottom: 35px;
+    line-height: 1.3;
+}
+
+.subscribe-box {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.subscribe-box input {
+    flex: 1;
+    padding: 18px 20px;
+    width: 320px;
+    border-radius: 50px 0 0 50px;
+    border: none;
+    border-right: none;
+    outline: none;
+    background: transparent;
+    font-size: 18px;
+}
+
+.subscribe-box button {
+    padding: 18px 35px;
+    background: darkblue;
+    color: white;
+    border: 2px solid white;
+    border-left: none;
+    border-radius: 0 50px 50px 0;
+    background: #0033a1;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subscribe-box button:hover {
+    background: #0044d6;
+}
+
+.footer {
+    background: white;
+    padding: 50px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* 3 kutitë e sipërme */
+.footer-top {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 40px;
+}
+
+.footer-info-box {
+    margin: 60px;
+    background: #f4f3ef;
+    padding: 18px 25px;
+    border-radius: 12px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    width: 300px;
+}
+
+.footer-info-box p {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.footer-info-box h4 {
+    margin: 0;
+    font-weight: 600;
+}
+
+/* Ikonat blu */
+.icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.blue {
+    background: #2563eb;
+}
+
+/* CONTENT poshtë */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.footer-about {
+    width: 30%;
+}
+
+.footer-about .logo {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+.footer-about p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.social i {
+    margin-right: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #666;
+}
+
+.footer-links h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer-links a {
+    display: block;
+    color: #444;
+    text-decoration: none;
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #2563eb;
+}
+
+.footer-bottom {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 14px;
+    color: #444;
+}
